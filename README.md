@@ -78,8 +78,8 @@ const islem = {
 
 `Spring Boot` `Angular 18` `TensorFlow` `PostgreSQL` `Docker` `Kotlin`
 
-- 🔍 AI Visual Search (97% accuracy)
-- 🚚 Real-time GPS tracking
+- 🔍 AI Visual Search (CNN 97% accuracy)
+- 🚚 Real-time GPS delivery tracking
 - 🤖 Intelligent chat support
 - 💳 Stripe & COD payments
 
@@ -91,14 +91,14 @@ const islem = {
 <td width="50%" valign="top">
 
 ### 📈 AI Stock Trading Platform
-**AI-Powered market predictions**
+**Enterprise-grade financial predictions**
 
-`Python` `LSTM` `XGBoost` `FastAPI` `React` `MongoDB`
+`Angular 18` `Spring Boot 3` `TensorFlow/Keras` `Chart.js` `PostgreSQL`
 
-- 📊 Real-time market analysis
-- 🧠 ML prediction models
-- 📉 Technical indicators
-- 🔔 Smart alerts system
+- 🧠 LSTM Neural Networks for predictions
+- 📊 Real-time market data & WebSocket
+- 💎 3-tier subscription model
+- 🔐 JWT authentication & RBAC
 
 <a href="https://github.com/Gharsallah-Islem/AI-Stock-Trading-Platform">
   <img src="https://img.shields.io/badge/View_Project-6366F1?style=for-the-badge&logo=github&logoColor=white"/>
@@ -110,14 +110,14 @@ const islem = {
 <td width="50%" valign="top">
 
 ### 💼 UpToHire Platform
-**Modern recruitment solution**
+**AI-Powered career & recruitment**
 
-`Next.js` `Node.js` `PostgreSQL` `Redis` `Docker`
+`React 18` `Spring Boot 3.4` `Stanford CoreNLP` `HuggingFace` `SQLite`
 
-- 👥 Candidate matching
-- 📝 Application tracking
-- 🎯 Skills assessment
-- 📧 Automated workflows
+- 📝 AI Resume Scoring & ATS analysis
+- 🌐 Real-time job scraping (20+ sites)
+- ⚖️ Bias detection & mitigation
+- 🔒 Privacy-first, AES-256 encryption
 
 <a href="https://github.com/Gharsallah-Islem/UpToHire-Platform">
   <img src="https://img.shields.io/badge/View_Project-6366F1?style=for-the-badge&logo=github&logoColor=white"/>
@@ -144,6 +144,7 @@ innovative solutions and experiments.
 </table>
 
 </div>
+
 
 ---
 
