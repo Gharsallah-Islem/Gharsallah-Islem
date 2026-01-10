@@ -28,9 +28,11 @@
 
 ---
 
-<img align="right" width="280" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" alt="Coding"/>
-
 ## 🧑‍💻 About Me
+
+<table>
+<tr>
+<td width="60%">
 
 ```typescript
 const islem = {
@@ -52,7 +54,14 @@ const islem = {
 };
 ```
 
-<br clear="right"/>
+</td>
+<td width="40%" align="center">
+
+<img src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" width="100%" alt="Coding"/>
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -62,7 +71,7 @@ const islem = {
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 🚗 AutoParts E-Commerce
 **Full-featured automotive marketplace**
@@ -79,9 +88,9 @@ const islem = {
 </a>
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 📈 Stock Trading Platform
+### 📈 AI Stock Trading Platform
 **AI-Powered market predictions**
 
 `Python` `LSTM` `XGBoost` `FastAPI` `React` `MongoDB`
@@ -91,16 +100,16 @@ const islem = {
 - 📉 Technical indicators
 - 🔔 Smart alerts system
 
-<a href="https://github.com/Gharsallah-Islem">
+<a href="https://github.com/Gharsallah-Islem/AI-Stock-Trading-Platform">
   <img src="https://img.shields.io/badge/View_Project-6366F1?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 💼 Up-to-Hire Platform
+### 💼 UpToHire Platform
 **Modern recruitment solution**
 
 `Next.js` `Node.js` `PostgreSQL` `Redis` `Docker`
@@ -110,12 +119,12 @@ const islem = {
 - 🎯 Skills assessment
 - 📧 Automated workflows
 
-<a href="https://github.com/Gharsallah-Islem">
+<a href="https://github.com/Gharsallah-Islem/UpToHire-Platform">
   <img src="https://img.shields.io/badge/View_Project-6366F1?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 🌟 More Projects
 **Exploring my repositories**
@@ -123,6 +132,8 @@ const islem = {
 I'm constantly building and learning.
 Check out my GitHub for more
 innovative solutions and experiments.
+
+<br/>
 
 <a href="https://github.com/Gharsallah-Islem?tab=repositories">
   <img src="https://img.shields.io/badge/View_All_Projects-6366F1?style=for-the-badge&logo=github&logoColor=white"/>
@@ -153,7 +164,6 @@ innovative solutions and experiments.
 ### 📱 Mobile
 <p>
   <img src="https://skillicons.dev/icons?i=kotlin,flutter,react&theme=dark" />
-  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
 </p>
 
 ### ⚙️ Backend
@@ -165,7 +175,6 @@ innovative solutions and experiments.
 <p>
   <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis,kafka&theme=dark" />
 </p>
-
 <p>
   <img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white"/>
   <img src="https://img.shields.io/badge/Apache_Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black"/>
@@ -185,7 +194,6 @@ innovative solutions and experiments.
 <p>
   <img src="https://skillicons.dev/icons?i=docker,git,github,gitlab,linux&theme=dark" />
 </p>
-
 <p>
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white"/>
   <img src="https://img.shields.io/badge/GitLab_CI-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white"/>
