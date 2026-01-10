@@ -1,146 +1,217 @@
-<!-- Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=200&section=header&text=Islem%20Gharsallah&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20AI/ML%20Enthusiast&descAlignY=55&descSize=18"/>
+<!-- Animated Header -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=12,14,16,18,20&height=300&section=header&text=Islem%20Gharsallah&fontSize=70&fontColor=fff&animation=twinkling&fontAlignY=40&desc=Software%20Engineer%20•%20Full%20Stack%20Developer%20•%20AI%20Specialist&descSize=20&descAlignY=60"/>
+</div>
+
+<!-- Social Badges -->
+<div align="center">
+  <a href="mailto:islemgharsallah86@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+  </a>
+  <a href="https://www.linkedin.com/in/islem-gharsallah-649a63305/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/Gharsallah-Islem">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=Gharsallah-Islem&style=for-the-badge&color=blueviolet" alt="Profile Views"/>
+</div>
+
+<br/>
+
+<!-- Typing Animation -->
+<div align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=100&lines=%F0%9F%9A%80+Turning+Ideas+Into+Scalable+Solutions;%F0%9F%A4%96+Integrating+AI+Into+Real-World+Applications;%F0%9F%8C%90+Building+End-to-End+Digital+Products" alt="Typing SVG"/>
+  </a>
+</div>
+
+---
+
+<img align="right" width="280" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" alt="Coding"/>
+
+## 🧑‍💻 About Me
+
+```typescript
+const islem = {
+    role: "Software Engineer",
+    location: "Tunisia 🇹🇳",
+    education: "IT Engineering (Final Year)",
+    
+    expertise: [
+        "Full Stack Development",
+        "AI & Machine Learning",
+        "Big Data Processing",
+        "Mobile Development"
+    ],
+    
+    currentlyBuilding: "Scalable Enterprise Solutions",
+    passionateAbout: "Solving Complex Problems with Code",
+    
+    funFact: "I debug with coffee ☕ and ship with confidence 🚀"
+};
+```
+
+<br clear="right"/>
+
+---
+
+## 🚀 Featured Projects
 
 <div align="center">
-  <a href="mailto:islemgharsallah86@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://www.linkedin.com/in/islem-gharsallah-649a63305/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://github.com/Gharsallah-Islem"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-  <img src="https://komarev.com/ghpvc/?username=Gharsallah-Islem&label=Profile%20Views&color=blueviolet&style=for-the-badge" alt="Profile Views"/>
+
+<table>
+<tr>
+<td width="50%">
+
+### 🚗 AutoParts E-Commerce
+**Full-featured automotive marketplace**
+
+`Spring Boot` `Angular 18` `TensorFlow` `PostgreSQL` `Docker` `Kotlin`
+
+- 🔍 AI Visual Search (97% accuracy)
+- 🚚 Real-time GPS tracking
+- 🤖 Intelligent chat support
+- 💳 Stripe & COD payments
+
+<a href="https://github.com/Gharsallah-Islem/Car_e-commerce">
+  <img src="https://img.shields.io/badge/View_Project-6366F1?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+<td width="50%">
+
+### 📈 Stock Trading Platform
+**AI-Powered market predictions**
+
+`Python` `LSTM` `XGBoost` `FastAPI` `React` `MongoDB`
+
+- 📊 Real-time market analysis
+- 🧠 ML prediction models
+- 📉 Technical indicators
+- 🔔 Smart alerts system
+
+<a href="https://github.com/Gharsallah-Islem">
+  <img src="https://img.shields.io/badge/View_Project-6366F1?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 💼 Up-to-Hire Platform
+**Modern recruitment solution**
+
+`Next.js` `Node.js` `PostgreSQL` `Redis` `Docker`
+
+- 👥 Candidate matching
+- 📝 Application tracking
+- 🎯 Skills assessment
+- 📧 Automated workflows
+
+<a href="https://github.com/Gharsallah-Islem">
+  <img src="https://img.shields.io/badge/View_Project-6366F1?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+<td width="50%">
+
+### 🌟 More Projects
+**Exploring my repositories**
+
+I'm constantly building and learning.
+Check out my GitHub for more
+innovative solutions and experiments.
+
+<a href="https://github.com/Gharsallah-Islem?tab=repositories">
+  <img src="https://img.shields.io/badge/View_All_Projects-6366F1?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+</tr>
+</table>
+
+</div>
+
+---
+
+## 💻 Tech Stack
+
+<div align="center">
+
+### 🔤 Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=java,python,typescript,javascript,kotlin,php,c&theme=dark" />
+</p>
+
+### 🖥️ Frontend
+<p>
+  <img src="https://skillicons.dev/icons?i=angular,react,nextjs,tailwind,html,css,sass&theme=dark" />
+</p>
+
+### 📱 Mobile
+<p>
+  <img src="https://skillicons.dev/icons?i=kotlin,flutter,react&theme=dark" />
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+</p>
+
+### ⚙️ Backend
+<p>
+  <img src="https://skillicons.dev/icons?i=spring,nodejs,fastapi,symfony&theme=dark" />
+</p>
+
+### 🗄️ Databases & Big Data
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis,kafka&theme=dark" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Apache_Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white"/>
+</p>
+
+### 🤖 AI & Machine Learning
+<p>
+  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch&theme=dark" />
+  <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white"/>
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+</p>
+
+### 🛠️ DevOps & Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,git,github,gitlab,linux&theme=dark" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitLab_CI-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white"/>
+</p>
+
+</div>
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Gharsallah-Islem&show_icons=true&theme=algolia&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117"/>
+  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Gharsallah-Islem&layout=compact&langs_count=8&theme=algolia&hide_border=true&bg_color=0d1117"/>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=667EEA&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=100&lines=Building+Production-Grade+Applications;Integrating+AI+into+Real-World+Solutions;Creating+Seamless+User+Experiences" alt="Typing SVG"/>
+  <img src="https://streak-stats.demolab.com?user=Gharsallah-Islem&theme=tokyonight-duo&hide_border=true&background=0D1117&stroke=6366F1&ring=6366F1&fire=F97316&currStreakLabel=6366F1" alt="GitHub Streak"/>
 </div>
 
----
-
-## 👨‍💻 About Me
-
-> *"Code is like humor. When you have to explain it, it's bad."* – Cory House
-
-I'm a **Final Year IT Engineering Student** passionate about creating impactful software solutions. I specialize in building **full-stack applications** with modern technologies and integrating **AI/ML capabilities** to solve real-world problems.
-
-<img align="right" alt="Coding" width="300" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif"/>
-
-### 🎯 What I Do
-
-- 🚀 **Full-Stack Development** — End-to-end application development
-- 🤖 **AI/ML Integration** — Bringing intelligence to applications
-- 📱 **Mobile Development** — Native Android with Kotlin
-- ☁️ **Cloud & DevOps** — Docker, CI/CD pipelines
-- 🎨 **UI/UX Design** — Creating intuitive interfaces
-
-### 🔭 Currently
-
-- 💼 Building **production-ready e-commerce platforms**
-- 🧠 Training **CNN models** for image recognition (~97% accuracy)
-- 📊 Exploring **real-time data processing** with WebSockets
-- 🌱 Learning **cloud architecture** and **microservices**
-
----
-
-## 🏆 Featured Project
+<br/>
 
 <div align="center">
-
-### 🚗 AutoParts Store — Enterprise E-Commerce Platform
-
-[![GitHub Stars](https://img.shields.io/github/stars/Gharsallah-Islem/Car_e-commerce?style=for-the-badge&color=yellow)](https://github.com/Gharsallah-Islem/Car_e-commerce)
-[![GitHub Forks](https://img.shields.io/github/forks/Gharsallah-Islem/Car_e-commerce?style=for-the-badge&color=blue)](https://github.com/Gharsallah-Islem/Car_e-commerce)
-
-<a href="https://github.com/Gharsallah-Islem/Car_e-commerce">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Gharsallah-Islem&repo=Car_e-commerce&theme=tokyonight&hide_border=true" alt="Car E-Commerce"/>
-</a>
-
-</div>
-
-**A full-featured e-commerce ecosystem with AI-powered tools:**
-
-| Feature | Technology |
-|---------|------------|
-| 🔍 **AI Visual Search** | EfficientNetB0 CNN (~97% accuracy) |
-| 🚚 **Real-Time Tracking** | WebSocket + Leaflet Maps |
-| 🤖 **AI Chat Support** | Intelligent product assistant |
-| 💳 **Payments** | Stripe + Cash on Delivery |
-| 📊 **Admin Dashboard** | Real-time analytics & charts |
-| 📱 **Mobile App** | Native Android (Kotlin) |
-
-**Tech Stack:**
-`Spring Boot` `Angular 18` `FastAPI` `TensorFlow` `PostgreSQL` `Docker` `Kotlin`
-
----
-
-## 🛠️ Technical Skills
-
-<div align="center">
-
-### Languages & Frameworks
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Kotlin](https://img.shields.io/badge/Kotlin-0095D5?style=for-the-badge&logo=kotlin&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-
-### Backend
-
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Symfony](https://img.shields.io/badge/Symfony-000000?style=for-the-badge&logo=symfony&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-
-### Frontend
-
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-
-### AI & Data Science
-
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-
-### Databases & Cloud
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-
-### DevOps & Tools
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellij-idea&logoColor=white)
-
-</div>
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Gharsallah-Islem&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=0D1117" alt="GitHub Stats" height="180"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gharsallah-Islem&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&langs_count=8" alt="Top Languages" height="180"/>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Gharsallah-Islem&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak"/>
-</div>
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Gharsallah-Islem&theme=tokyonight&no-frame=true&row=1&column=7&margin-w=15" alt="GitHub Trophies"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=Gharsallah-Islem&theme=discord&no-frame=true&no-bg=true&column=7&margin-w=15" alt="Trophies"/>
 </div>
 
 ---
@@ -148,73 +219,68 @@ I'm a **Final Year IT Engineering Student** passionate about creating impactful 
 ## 📈 Contribution Graph
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Gharsallah-Islem&theme=tokyo-night&hide_border=true&area=true&bg_color=0D1117" alt="Activity Graph"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Gharsallah-Islem&bg_color=0d1117&color=6366f1&line=6366f1&point=f97316&area=true&hide_border=true" alt="Contribution Graph"/>
 </div>
 
 ---
 
-## 🎓 Education & Achievements
-
-<table>
-<tr>
-<td width="50%">
-
-### 🎓 Education
-- 📚 **IT Engineering Student** (Final Year)
-- 🏫 Specializing in Software Engineering
-- 📍 Tunisia
-
-</td>
-<td width="50%">
-
-### 🏆 Achievements
-- 🥇 Built production e-commerce with AI (~97% model accuracy)
-- 🥈 Stock prediction system with LSTM & XGBoost
-- 🥉 Multiple hackathon participations
-- ⭐ Open source contributor
-
-</td>
-</tr>
-</table>
-
----
-
-## 🤝 Let's Connect!
+## 🎯 What I Bring to the Table
 
 <div align="center">
 
-I'm always open to interesting conversations and collaboration opportunities!
+| 🏗️ **Architecture** | 🚀 **Performance** | 🔒 **Security** | 📱 **Cross-Platform** |
+|:---:|:---:|:---:|:---:|
+| Scalable Systems | Optimized Solutions | Best Practices | Web, Mobile, API |
+
+| 🤖 **AI/ML** | 📊 **Big Data** | ☁️ **DevOps** | 🤝 **Collaboration** |
+|:---:|:---:|:---:|:---:|
+| Deep Learning | Data Pipelines | CI/CD, Docker | Agile, Git Flow |
+
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+### 🎯 Open to Opportunities
+
+<p>
+  <img src="https://img.shields.io/badge/✅_Full_Stack_Development-6366F1?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/✅_AI%2FML_Engineering-6366F1?style=for-the-badge"/>
+</p>
+<p>
+  <img src="https://img.shields.io/badge/✅_Big_Data_Engineering-6366F1?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/✅_Software_Engineering-6366F1?style=for-the-badge"/>
+</p>
+
+<br/>
+
+**📫 Reach out for collaborations, opportunities, or just to say hi!**
 
 <a href="mailto:islemgharsallah86@gmail.com">
-  <img src="https://img.shields.io/badge/📧_Email_Me-667eea?style=for-the-badge" alt="Email"/>
+  <img src="https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 <a href="https://www.linkedin.com/in/islem-gharsallah-649a63305/">
-  <img src="https://img.shields.io/badge/💼_LinkedIn-0077B5?style=for-the-badge" alt="LinkedIn"/>
+  <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<br/><br/>
-
-### 💡 Open to Opportunities
-
-✅ Full-Stack Development Roles<br/>
-✅ AI/ML Engineering Positions<br/>
-✅ Internships & Graduate Programs<br/>
-✅ Freelance Projects<br/>
-
 </div>
 
 ---
 
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote"/>
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Dev Quote"/>
 </div>
 
 ---
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=120&section=footer"/>
+<!-- Footer -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,16,18,20&height=150&section=footer"/>
 
 <div align="center">
-  <b>⭐ If you like my work, consider giving my repositories a star! ⭐</b>
+  <img src="https://img.shields.io/badge/⭐_Thanks_for_visiting!_⭐-6366F1?style=for-the-badge"/>
   <br/><br/>
-  <img src="https://img.shields.io/badge/Thanks%20for%20visiting!-667eea?style=for-the-badge" alt="Thanks"/>
+  <sub>💡 <i>Building the future, one commit at a time</i> 💡</sub>
 </div>
